@@ -1,0 +1,13 @@
+bin/
+obj/
+out/
+.vs/
+.idea/
+*.user
+.DS_Store
+TestResults/
+*.trx
+logs/
+*.log
+.env
+*.env
